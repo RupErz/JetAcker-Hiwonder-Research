@@ -186,7 +186,7 @@ class LidarController(Node):
                         self.get_logger().info(f"SMART: left={min_dist_left:.2f} m, right={min_dist_right:.2f} m -> {'LEFT' if min_dist_left > min_dist_right else 'RIGHT'}")
                         self.last_act = 4
                         self.mecanum_pub.publish(twist)
-                        self.timestamp = time.time() + 0.5
+                        self.timestamp = time.time() + 1.5
                     elif self.last_act == 4:
                         self.last_act = 5
                         self.mecanum_pub.publish(twist)
