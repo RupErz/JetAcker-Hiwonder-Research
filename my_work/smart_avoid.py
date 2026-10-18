@@ -178,7 +178,11 @@ class LidarController(Node):
                     min_dist_right = min_dist_right_.min()
                     if self.last_act == 3: 
                         twist.linear.x = self.speed
-                        twist.angular.z = -twist.linear.x/0.7 # # 右转转弯半径设为0.7m(set right turn radius to 0.7m)
+                        # twist.angular.z = -twist.linear.x/0.7 # # 右转转弯半径设为0.7m(set right turn radius to 0.7m)
+                        if min_dist_left > min_dist_right:   # Left is more open
+                            twist.angular.z = twist.linear.x/0.7    # turn left
+                        else:
+                            twist.angular.z = -twist.linear.x/0.7   # turn right
                         self.last_act = 4
                         self.mecanum_pub.publish(twist)
                         self.timestamp = time.time() + 0.5
@@ -251,7 +255,7 @@ class LidarController(Node):
                         self.pid_yaw.clear()
                     self.mecanum_pub.publish(twist)
 def main():
-    node = LidarController('lidar_app')
+    node = LidarController('smart_avoid')
     rclpy.spin(node)  # 循环等待ROS2退出(Loop waiting for ROS2 to exit)
 
 if __name__ == "__main__":
