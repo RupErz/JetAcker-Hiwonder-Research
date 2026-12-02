@@ -1,4 +1,4 @@
-# JetAcker Robot — System Analysis and AMCL Localization Study
+# JetAcker Robot: System Analysis and AMCL Localization Study
 
 Independent Study, Fall 2026 — Nghia (Rupert) Vu, Arkansas State University
 Research supervisor: Dr. Dong Hoon Kim · Independent Study: Dr. Qualls
