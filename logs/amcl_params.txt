@@ -1,0 +1,51 @@
+1:amcl:
+2-  ros__parameters:
+3-    use_sim_time: False
+4-    alpha1: 0.2
+5-    alpha2: 0.2
+6-    alpha3: 0.2
+7-    alpha4: 0.2
+8-    alpha5: 0.2
+9-    base_frame_id: "base_footprint"
+10-    beam_skip_distance: 0.5
+11-    beam_skip_error_threshold: 0.9
+12-    beam_skip_threshold: 0.3
+13-    do_beamskip: false
+14-    global_frame_id: "map"
+15-    lambda_short: 0.1
+16-    laser_likelihood_max_dist: 2.0
+17-    laser_max_range: 10.0
+18-    laser_min_range: 0.2
+19-    laser_model_type: "likelihood_field"
+20-    max_beams: 60
+21-    max_particles: 3000
+22-    min_particles: 500
+23-    odom_frame_id: "odom"
+24-    pf_err: 0.05
+25-    pf_z: 0.99
+26-    recovery_alpha_fast: 0.0
+27-    recovery_alpha_slow: 0.0
+28-    resample_interval: 1
+29-    robot_model_type: "nav2_amcl::DifferentialMotionModel"
+30-    save_pose_rate: 0.5
+31-    sigma_hit: 0.2
+32-    tf_broadcast: true
+33-    transform_tolerance: 1.0
+34-    update_min_a: 0.2
+35-    update_min_d: 0.25
+36-    z_hit: 0.5
+37-    z_max: 0.05
+38-    z_rand: 0.5
+39-    z_short: 0.05
+40-    scan_topic: scan
+41-    set_initial_pose: True
+42-    initial_pose: 
+43-      x: 0.0
+44-      y: 0.0
+45-      yaw: 0.0
+46-
+47-amcl_map_client:
+48-  ros__parameters:
+49-    use_sim_time: False
+50-
+51-amcl_rclcpp_node:

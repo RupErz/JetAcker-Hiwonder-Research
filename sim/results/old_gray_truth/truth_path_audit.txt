@@ -1,0 +1,16 @@
+open 0 3330 40200
+closed 0 3439 40200
+walls 0 0 40200
+proposed_improvements/runs_E1_3000_unknown_unknown_footprint.csv 0 3330 40200 344 4200
+proposed_improvements/runs_E1_3000_unknown_unknown_footprint_boundary.csv 0 3330 40200 344 4200
+proposed_improvements/runs_E3_unknown_unknown_footprint.csv 0 3439 40200 355 4200
+runs_E1_10000_unknown_free.csv 0 3330 40200 344 4200
+runs_E1_10000_unknown_wall.csv 0 0 40200 0 4200
+runs_E1_3000_unknown_free.csv 0 3330 40200 344 4200
+runs_E1_3000_unknown_wall.csv 0 0 40200 0 4200
+runs_E2_full360.csv 0 3330 40200 344 4200
+runs_E3_fake_wall.csv 0 3439 40200 355 4200
+unknown_unknown/runs_E1_10000_unknown_unknown.csv 0 3330 40200 344 4200
+unknown_unknown/runs_E1_3000_unknown_unknown.csv 0 3330 40200 344 4200
+wall_fix/runs_E1_10000_unknown_wall.csv 0 0 40200 0 4200
+wall_fix/runs_E1_3000_unknown_wall.csv 0 0 40200 0 4200
